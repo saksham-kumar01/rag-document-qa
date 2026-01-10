@@ -50,7 +50,7 @@ except RuntimeError:
     asyncio.set_event_loop(loop)
 
 
-# Initialize session state
+
 def init_session_state():
     """Initialize all session state variables"""
     if "messages" not in st.session_state:

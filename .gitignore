@@ -94,3 +94,12 @@ vector_store/
 # API keys and secrets
 secrets.toml
 .secrets/
+
+
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
